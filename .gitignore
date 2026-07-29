@@ -1,0 +1,16 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
+*.orig.*
+.env
+
+# backend/ and admin/ are their own independent git repos + Vercel deploys,
+# not part of this repo.
+/backend/
+/admin/
+
+# Local Claude Code tooling config, not part of the app.
+.claude/
