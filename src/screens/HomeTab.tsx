@@ -9,6 +9,8 @@ import { LogoMark } from "../components/LogoMark";
 import { usePredictions } from "../hooks/usePredictions";
 import { ScanType } from "../types";
 
+
+
 const SCAN_TYPES: { id: ScanType; label: string; desc: string; screenDesc: string; icon: LucideIcon; color: string }[] = [
   { id: "dr", label: "Diabetic Retinopathy", desc: "5-level severity classification (0–4)", screenDesc: "diabetic retinopathy severity", icon: Eye, color: colors.cyan },
   { id: "glaucoma", label: "Glaucoma", desc: "Binary risk detection from optic disc", screenDesc: "glaucoma risk", icon: Shield, color: colors.orange },
