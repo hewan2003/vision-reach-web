@@ -78,7 +78,7 @@ export function ScanView({ onImagePicked, onBack }: { onImagePicked: (uri: strin
 
       <View>
         <Text style={styles.h1}>Analyze your retinal scan</Text>
-        <Text style={styles.lead}>Upload a retinal scan for AI-powered {active.label} screening.</Text>
+        <Text style={styles.lead}>Upload a retinal scan for AI-enabled {active.label} screening.</Text>
       </View>
 
       <Pressable onPress={pickImage} style={styles.dropzone}>
